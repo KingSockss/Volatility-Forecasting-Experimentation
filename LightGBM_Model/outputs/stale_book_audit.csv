@@ -1,0 +1,9 @@
+scenario,model,scope,rows,anchor_stale_rows,anchor_stale_rate,target_stale_rows,target_stale_rate,target_very_stale_rows,target_very_stale_rate
+keep_stale,all,all_eligible_anchor_rows,67482,3373,0.04998369935686554,3350,0.049642867727690346,1172,0.017367594321448684
+drop_stale,all,all_eligible_anchor_rows,64109,0,0.0,2178,0.0339733890717372,0,0.0
+drop_stale,garch_1_1,test_predictions,21090,0,0.0,817,0.03873873873873874,0,0.0
+drop_stale,lightgbm,test_predictions,21090,0,0.0,817,0.03873873873873874,0,0.0
+drop_stale,logistic_regression,test_predictions,21090,0,0.0,817,0.03873873873873874,0,0.0
+keep_stale,garch_1_1,test_predictions,22326,1236,0.05536146197258801,1242,0.055630206933619995,425,0.019036101406431964
+keep_stale,lightgbm,test_predictions,22326,1236,0.05536146197258801,1242,0.055630206933619995,425,0.019036101406431964
+keep_stale,logistic_regression,test_predictions,22326,1236,0.05536146197258801,1242,0.055630206933619995,425,0.019036101406431964

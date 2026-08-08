@@ -1,0 +1,9 @@
+Venv/
+venv/
+.venv/
+.DS_Store
+.matplotlib-cache/
+__pycache__/
+*.py[cod]
+/data/
+/Data_Sourcing/*.csv

@@ -1,0 +1,44 @@
+{
+  "calibration": "sigmoid",
+  "calibration_bins": 10,
+  "end_filter": null,
+  "feature_count": 178,
+  "fold_count": 3,
+  "folds": [
+    {
+      "fold": 1,
+      "test_end": "2026-04-14 05:00:00+00:00",
+      "test_start": "2026-04-07 05:00:00+00:00",
+      "train_end": "2026-03-31 05:00:00+00:00",
+      "train_start": "2026-03-01 05:00:00+00:00",
+      "val_end": "2026-04-07 05:00:00+00:00",
+      "val_start": "2026-03-31 05:00:00+00:00"
+    },
+    {
+      "fold": 2,
+      "test_end": "2026-04-21 05:00:00+00:00",
+      "test_start": "2026-04-14 05:00:00+00:00",
+      "train_end": "2026-04-07 05:00:00+00:00",
+      "train_start": "2026-03-08 05:00:00+00:00",
+      "val_end": "2026-04-14 05:00:00+00:00",
+      "val_start": "2026-04-07 05:00:00+00:00"
+    },
+    {
+      "fold": 3,
+      "test_end": "2026-04-28 05:00:00+00:00",
+      "test_start": "2026-04-21 05:00:00+00:00",
+      "train_end": "2026-04-14 05:00:00+00:00",
+      "train_start": "2026-03-15 05:00:00+00:00",
+      "val_end": "2026-04-21 05:00:00+00:00",
+      "val_start": "2026-04-14 05:00:00+00:00"
+    }
+  ],
+  "input_path": "/Users/socks/Repositories/Volatility-Forecasting-Experimentation/data/processed/btcusdt_futures_vol_jump_dataset.parquet",
+  "output_dir": "/Users/socks/Repositories/Volatility-Forecasting-Experimentation/LightGBM_Model/outputs",
+  "rows_after_feature_engineering": 91621,
+  "rows_in_input": 91621,
+  "start_filter": null,
+  "target_positive_rate_eligible_drop_stale": 0.08009795816500023,
+  "target_positive_rate_eligible_keep_stale": 0.0797990575264515,
+  "timezone_for_naive_filters": "UTC"
+}
